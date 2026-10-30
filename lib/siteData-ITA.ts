@@ -9,9 +9,7 @@ import {
   Lightbulb as Idea,
   Target as Aim,
   UserRound,
-  // >>> PAPER: decommentare insieme alla voce di menu "Pubblicazioni" qui sotto
-  // BookOpen,
-  // <<< PAPER
+  BookOpen,
 } from "lucide-react"
 
 export const landing = [
@@ -21,24 +19,16 @@ export const landing = [
 export const navItems = [
   { name: "Chi sono", id: "About", icon: UserRound },
   { name: "Formazione", id: "Education", icon: GraduationCap },
-  // >>> PAPER: decommentare quando il paper sarà pubblico (l'id della sezione è "publications")
-  // { name: "Pubblicazioni", id: "Publications", icon: BookOpen },
-  // <<< PAPER
+  { name: "Pubblicazioni", id: "Publications", icon: BookOpen },
   { name: "Progetti", id: "Projects", icon: Code },
   { name: "Esperienze", id: "Experience", icon: Briefcase },
   { name: "Certificazioni", id: "Certifications", icon: Award },
 ] satisfies SiteData["navItems"]
 
 export const about = [
-  // >>> PAPER: quando il paper sarà pubblico, sostituire il primo elemento con questo
-  // {
-  //   icon: Hello,
-  //   text: "Ciao, sono Gianluca, studente di Laurea Magistrale in Ingegneria Informatica al Politecnico di Milano e primo autore di un articolo accettato a ICSOC 2026 (CORE A) sulla robustezza degli oracoli blockchain basati su LLM.",
-  // },
-  // <<< PAPER
   {
     icon: Hello,
-    text: "Ciao, sono Gianluca, studente di Laurea Magistrale in Ingegneria Informatica al Politecnico di Milano, specializzato in tecnologie ICT, Business e Innovazione.",
+    text: "Ciao, sono Gianluca, studente di Laurea Magistrale in Ingegneria Informatica al Politecnico di Milano e primo autore di un articolo accettato a ICSOC 2026 (CORE A) sulla robustezza degli oracoli blockchain basati su LLM.",
   },
   {
     icon: Studies,
@@ -81,29 +71,28 @@ export const education = [
 
 // >>> PAPER: decommentare (e tenere allineata la voce di menu "Pubblicazioni" sopra). Array vuoto = la sezione non viene mostrata.
 export const publications = [
-  // {
-  //   title: "Assessing the Robustness of LLM-Based Oracles for Blockchain-Based Services",
-  //   authors: [
-  //     { name: "Gianluca Di Paola", isMe: true },
-  //     { name: "Alessandro Vitobello" },
-  //     { name: "Elisabetta Di Nitto" },
-  //     { name: "Giovanni Quattrocchi" },
-  //   ],
-  //   description: "ICSOC 2026 · CORE A · Lodz, Polonia · dicembre 2026",
-  //   status: "Accettato", // poi: "Pubblicato"
-  //   content:
-  //     "Articolo accettato a ICSOC 2026, come primo autore. Valuta l'oracolo C-LLM contro nodi malevoli coordinati su 3 famiglie di LLM e 64 configurazioni: in 35 di esse i nodi malevoli superano quelli onesti in credibilità. C-LLM è inoltre confrontato con oracoli basati sul giudizio umano (Astraea, DeepThought). Il pacchetto di replica è archiviato su Zenodo e Software Heritage.",
-  //   links: [
-  //     { label: "Codice e dati", url: "https://github.com/deib-polimi/CLLM-Assessment", kind: "code" },
-  //     { label: "Zenodo", url: "https://doi.org/10.5281/zenodo.21430174", kind: "data" },
-  //     { label: "Software Heritage", url: "https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/deib-polimi/CLLM-Assessment", kind: "data" },
-  //     // NOTE: una volta pubblicato, aggiungere { label: "Articolo (DOI)", url: "https://doi.org/10.1007/<DOI reale>", kind: "paper" }
-  //   ],
-  //   badges: ["LLM", "Oracoli blockchain", "Valutazione della robustezza", "Python"],
-  //   badgeColor: "purple",
-  // },
+  {
+    title: "Assessing the Robustness of LLM-Based Oracles for Blockchain-Based Services",
+    authors: [
+      { name: "Gianluca Di Paola", isMe: true },
+      { name: "Alessandro Vitobello" },
+      { name: "Elisabetta Di Nitto" },
+      { name: "Giovanni Quattrocchi" },
+    ],
+    description: "ICSOC 2026 · CORE A · Lodz, Polonia · dicembre 2026",
+    status: "Accettato", // poi: "Pubblicato"
+    content:
+      "Articolo accettato a ICSOC 2026, come primo autore. Valuta l'oracolo C-LLM contro nodi malevoli coordinati su 3 famiglie di LLM e 64 configurazioni: in 35 di esse i nodi malevoli superano quelli onesti in credibilità. C-LLM è inoltre confrontato con oracoli basati sul giudizio umano (Astraea, DeepThought). Il pacchetto di replica è archiviato su Zenodo e Software Heritage.",
+    links: [
+      { label: "Codice e dati", url: "https://github.com/deib-polimi/CLLM-Assessment", kind: "code" },
+      { label: "Zenodo", url: "https://doi.org/10.5281/zenodo.21430174", kind: "data" },
+      { label: "Software Heritage", url: "https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/deib-polimi/CLLM-Assessment", kind: "data" },
+      // NOTE: una volta pubblicato, aggiungere { label: "Articolo (DOI)", url: "https://doi.org/10.1007/<DOI reale>", kind: "paper" }
+    ],
+    badges: ["LLM", "Oracoli blockchain", "Valutazione della robustezza", "Python"],
+    badgeColor: "purple",
+  },
 ] satisfies SiteData["publications"]
-// <<< PAPER
 
 // Ordine: i più rilevanti per primi (il carosello mostra le prime due card). Nessun colore ripetuto su card adiacenti.
 export const projects = [

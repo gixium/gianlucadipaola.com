@@ -9,9 +9,7 @@ import {
   Lightbulb as Idea,
   Target as Aim,
   UserRound,
-  // >>> PAPER: uncomment together with the "Publications" nav item below
-  // BookOpen,
-  // <<< PAPER
+  BookOpen,
 } from "lucide-react"
 
 export const landing = [
@@ -21,24 +19,16 @@ export const landing = [
 export const navItems = [
   { name: "About", id: "About", icon: UserRound },
   { name: "Education", id: "Education", icon: GraduationCap },
-  // >>> PAPER: uncomment when the paper goes public (the section id is "publications")
-  // { name: "Publications", id: "Publications", icon: BookOpen },
-  // <<< PAPER
+  { name: "Publications", id: "Publications", icon: BookOpen },
   { name: "Projects", id: "Projects", icon: Code },
   { name: "Experience", id: "Experience", icon: Briefcase },
   { name: "Certifications", id: "Certifications", icon: Award },
 ] satisfies SiteData["navItems"]
 
 export const about = [
-  // >>> PAPER: when the paper goes public, replace the first item with this one
-  // {
-  //   icon: Hello,
-  //   text: "Hi, I'm Gianluca, an M.Sc. student in Computer Engineering at Politecnico di Milano and first author of a paper accepted at ICSOC 2026 (CORE A) on the robustness of LLM-based blockchain oracles.",
-  // },
-  // <<< PAPER
   {
     icon: Hello,
-    text: "Hi, I'm Gianluca, an M.Sc. student in Computer Engineering at Politecnico di Milano, specialising in ICT Technologies, Business and Innovation.",
+    text: "Hi, I'm Gianluca, an M.Sc. student in Computer Engineering at Politecnico di Milano and first author of a paper accepted at ICSOC 2026 (CORE A) on the robustness of LLM-based blockchain oracles.",
   },
   {
     icon: Studies,
@@ -81,29 +71,28 @@ export const education = [
 
 // >>> PAPER: uncomment (and keep the "Publications" nav item above in sync). Empty array = the section is not rendered.
 export const publications = [
-  // {
-  //   title: "Assessing the Robustness of LLM-Based Oracles for Blockchain-Based Services",
-  //   authors: [
-  //     { name: "Gianluca Di Paola", isMe: true },
-  //     { name: "Alessandro Vitobello" },
-  //     { name: "Elisabetta Di Nitto" },
-  //     { name: "Giovanni Quattrocchi" },
-  //   ],
-  //   description: "ICSOC 2026 · CORE A · Lodz, Poland · December 2026",
-  //   status: "Accepted", // later: "Published"
-  //   content:
-  //     "First-author paper accepted at ICSOC 2026. It evaluates the C-LLM oracle against coordinated malicious nodes across 3 LLM families and 64 configurations: in 35 of them, malicious nodes overtook honest ones in credibility. C-LLM is also compared with human-based oracles (Astraea, DeepThought). The replication package is archived on Zenodo and Software Heritage.",
-  //   links: [
-  //     { label: "Code and data", url: "https://github.com/deib-polimi/CLLM-Assessment", kind: "code" },
-  //     { label: "Zenodo", url: "https://doi.org/10.5281/zenodo.21430174", kind: "data" },
-  //     { label: "Software Heritage", url: "https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/deib-polimi/CLLM-Assessment", kind: "data" },
-  //     // NOTE: once published, add { label: "Paper (DOI)", url: "https://doi.org/10.1007/<real DOI>", kind: "paper" }
-  //   ],
-  //   badges: ["LLM", "Blockchain oracles", "Robustness evaluation", "Python"],
-  //   badgeColor: "purple",
-  // },
+  {
+    title: "Assessing the Robustness of LLM-Based Oracles for Blockchain-Based Services",
+    authors: [
+      { name: "Gianluca Di Paola", isMe: true },
+      { name: "Alessandro Vitobello" },
+      { name: "Elisabetta Di Nitto" },
+      { name: "Giovanni Quattrocchi" },
+    ],
+    description: "ICSOC 2026 · CORE A · Lodz, Poland · December 2026",
+    status: "Accepted", // later: "Published"
+    content:
+      "First-author paper accepted at ICSOC 2026. It evaluates the C-LLM oracle against coordinated malicious nodes across 3 LLM families and 64 configurations: in 35 of them, malicious nodes overtook honest ones in credibility. C-LLM is also compared with human-based oracles (Astraea, DeepThought). The replication package is archived on Zenodo and Software Heritage.",
+    links: [
+      { label: "Code and data", url: "https://github.com/deib-polimi/CLLM-Assessment", kind: "code" },
+      { label: "Zenodo", url: "https://doi.org/10.5281/zenodo.21430174", kind: "data" },
+      { label: "Software Heritage", url: "https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/deib-polimi/CLLM-Assessment", kind: "data" },
+      // NOTE: once published, add { label: "Paper (DOI)", url: "https://doi.org/10.1007/<real DOI>", kind: "paper" }
+    ],
+    badges: ["LLM", "Blockchain oracles", "Robustness evaluation", "Python"],
+    badgeColor: "purple",
+  },
 ] satisfies SiteData["publications"]
-// <<< PAPER
 
 // Order: most relevant first (the carousel shows the first two cards). Colors never repeat on adjacent cards.
 export const projects = [
