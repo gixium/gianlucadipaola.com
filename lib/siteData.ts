@@ -28,7 +28,7 @@ export const navItems = [
 export const about = [
   {
     icon: Hello,
-    text: "Hi, I'm Gianluca, an M.Sc. student in Computer Engineering at Politecnico di Milano and first author of a paper accepted at ICSOC 2026 (CORE A) on the robustness of LLM-based blockchain oracles.",
+    text: "Hi, I'm Gianluca, an M.Sc. student in Computer Engineering at Politecnico di Milano and first author of a paper published at ICSOC 2026 (CORE A) on the robustness of LLM-based blockchain oracles.",
   },
   {
     icon: Studies,
@@ -80,14 +80,14 @@ export const publications = [
       { name: "Giovanni Quattrocchi" },
     ],
     description: "ICSOC 2026 · CORE A · Lodz, Poland · December 2026",
-    status: "Accepted", // later: "Published"
+    status: "Published",
     content:
-      "First-author paper accepted at ICSOC 2026. It evaluates the C-LLM oracle against coordinated malicious nodes across 3 LLM families and 64 configurations: in 35 of them, malicious nodes overtook honest ones in credibility. C-LLM is also compared with human-based oracles (Astraea, DeepThought). The replication package is archived on Zenodo and Software Heritage.",
+      "First-author paper published at ICSOC 2026. It evaluates the C-LLM oracle against coordinated malicious nodes across 3 LLM families and 64 configurations: in 35 of them, malicious nodes overtook honest ones in credibility. C-LLM is also compared with human-based oracles (Astraea, DeepThought). The replication package is archived on Zenodo and Software Heritage.",
     links: [
       { label: "Code and data", url: "https://github.com/deib-polimi/CLLM-Assessment", kind: "code" },
       { label: "Zenodo", url: "https://doi.org/10.5281/zenodo.21430174", kind: "data" },
       { label: "Software Heritage", url: "https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/deib-polimi/CLLM-Assessment", kind: "data" },
-      // NOTE: once published, add { label: "Paper (DOI)", url: "https://doi.org/10.1007/<real DOI>", kind: "paper" }
+      { label: "Paper (DOI)", url: "https://doi.org/10.1007/978-981-92-8606-5_24", kind: "paper" }
     ],
     badges: ["LLM", "Blockchain oracles", "Robustness evaluation", "Python"],
     badgeColor: "purple",

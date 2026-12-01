@@ -28,7 +28,7 @@ export const navItems = [
 export const about = [
   {
     icon: Hello,
-    text: "Ciao, sono Gianluca, studente di Laurea Magistrale in Ingegneria Informatica al Politecnico di Milano e primo autore di un articolo accettato a ICSOC 2026 (CORE A) sulla robustezza degli oracoli blockchain basati su LLM.",
+    text: "Ciao, sono Gianluca, studente di Laurea Magistrale in Ingegneria Informatica al Politecnico di Milano e primo autore di un articolo pubblicato a ICSOC 2026 (CORE A) sulla robustezza degli oracoli blockchain basati su LLM.",
   },
   {
     icon: Studies,
@@ -80,14 +80,14 @@ export const publications = [
       { name: "Giovanni Quattrocchi" },
     ],
     description: "ICSOC 2026 · CORE A · Lodz, Polonia · dicembre 2026",
-    status: "Accettato", // poi: "Pubblicato"
+    status: "Pubblicato",
     content:
-      "Articolo accettato a ICSOC 2026, come primo autore. Valuta l'oracolo C-LLM contro nodi malevoli coordinati su 3 famiglie di LLM e 64 configurazioni: in 35 di esse i nodi malevoli superano quelli onesti in credibilità. C-LLM è inoltre confrontato con oracoli basati sul giudizio umano (Astraea, DeepThought). Il pacchetto di replica è archiviato su Zenodo e Software Heritage.",
+      "Articolo pubblicato a ICSOC 2026, come primo autore. Valuta l'oracolo C-LLM contro nodi malevoli coordinati su 3 famiglie di LLM e 64 configurazioni: in 35 di esse i nodi malevoli superano quelli onesti in credibilità. C-LLM è inoltre confrontato con oracoli basati sul giudizio umano (Astraea, DeepThought). Il pacchetto di replica è archiviato su Zenodo e Software Heritage.",
     links: [
       { label: "Codice e dati", url: "https://github.com/deib-polimi/CLLM-Assessment", kind: "code" },
       { label: "Zenodo", url: "https://doi.org/10.5281/zenodo.21430174", kind: "data" },
       { label: "Software Heritage", url: "https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/deib-polimi/CLLM-Assessment", kind: "data" },
-      // NOTE: una volta pubblicato, aggiungere { label: "Articolo (DOI)", url: "https://doi.org/10.1007/<DOI reale>", kind: "paper" }
+      { label: "Articolo (DOI)", url: "https://doi.org/10.1007/978-981-92-8606-5_24", kind: "paper" }
     ],
     badges: ["LLM", "Oracoli blockchain", "Valutazione della robustezza", "Python"],
     badgeColor: "purple",
